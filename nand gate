@@ -1,0 +1,7 @@
+module nand_gate(
+    input A,
+    input B,
+    output y
+);
+nand(y,A,B);
+endmodule
